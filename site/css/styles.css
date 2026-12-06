@@ -1,0 +1,137 @@
+/* Site de la Dre méd. Verónica Rato — système de design.
+   Identité visuelle validée, reprise du prototype (fond noir, caisses gris très sombre,
+   double cadre réservé à l'ouverture et à la formation, navigation en pilule).
+   Toutes les couleurs et mesures sont des variables ci-dessous. */
+
+:root{
+  --bg:#0B0B0B;
+  --surface:#141414;
+  --frame:#3A3A3A;
+  --divider:#262626;
+  --text:#F5F5F5;
+  --text-title:#EDEDED;
+  --text-body:#D4D4D4;
+  --text-secondary:#A3A3A3;
+  --text-muted:#8C8C8C;
+  --accent:#FFFFFF;
+  --tint:#1C1C1C;
+  --ph1:#1F1F1F;
+  --serif:"Cormorant Garamond",Georgia,serif;
+  --sans:Barlow,system-ui,sans-serif;
+  --logo:Inter,system-ui,sans-serif;
+  --pad:20px 18px;
+  --gap:20px;
+  --max:1120px;
+  --read:680px;
+  --side:16px;
+  --box-shadow:inset 0 0 0 5px var(--surface),inset 0 0 0 6px var(--frame),0 1px 3px rgba(0,0,0,.05);
+  color-scheme:dark;
+}
+@media(min-width:1024px){:root{--pad:32px;--gap:32px;--side:24px}}
+
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;background:var(--bg);color:var(--text-body);font:400 15px/1.5 var(--sans);overflow-x:clip}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--side)}
+h1,h2,h3{margin:0;font-family:var(--serif);color:var(--text);font-weight:400;text-wrap:balance}
+p{margin:0}
+a{color:var(--text);text-decoration:underline;text-underline-offset:3px}
+a:hover{color:#fff}
+:focus-visible{outline:2px solid var(--text);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+.skip{position:absolute;left:-9999px;top:0;background:#F5F5F5;color:#0B0B0B;padding:10px 16px;border-radius:0 0 6px 0;z-index:20}
+.skip:focus{left:0}
+
+/* Caisses */
+.box{background:var(--surface);border:1px solid var(--frame);border-radius:2px;box-shadow:var(--box-shadow);padding:var(--pad);display:flex;flex-direction:column;gap:12px}
+.feature{background:var(--tint);box-shadow:inset 0 0 0 5px var(--tint),inset 0 0 0 6px #BDBDBD,0 1px 3px rgba(0,0,0,.4);border-color:#BDBDBD}
+.feature .stat{border-color:#333}
+
+/* Titres */
+.box-title{font:500 clamp(28px,3.2vw,38px)/1.1 var(--serif);color:var(--text);display:flex;flex-direction:column;gap:12px}
+.box-title::before{content:"";width:32px;height:2px;background:var(--accent)}
+.card-title{font:600 22px/1.2 var(--serif);color:var(--text-title)}
+.h-page{font-size:30px;line-height:1.1}
+@media(min-width:1024px){.h-page{font-size:52px}}
+.sub{font:400 22px/1.25 var(--serif);color:var(--text)}
+.caption{font-size:13px;color:var(--text-secondary)}
+.note{font-size:12px;color:var(--text-muted)}
+.read{max-width:var(--read)}
+
+/* Boutons */
+.btn{display:inline-flex;align-items:center;justify-content:center;height:48px;padding:0 26px;border-radius:24px;font:600 14px var(--serif);text-transform:uppercase;letter-spacing:2.5px;text-decoration:none;cursor:pointer}
+.btn-primary{background:#F5F5F5;color:#0B0B0B;border:1px solid #F5F5F5}
+.btn-primary:hover{color:#0B0B0B;background:#fff}
+.btn-secondary{background:transparent;color:var(--text);border:1px solid #6A6A6A}
+.btn-small{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 14px;border-radius:20px;background:transparent;border:1px solid #5A5A5A;color:var(--text);font:500 14px var(--sans);cursor:pointer;text-decoration:none}
+.btn-small svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
+
+/* Citation */
+.quote{border-left:2px solid var(--accent);padding-left:12px;display:flex;flex-direction:column;gap:4px}
+.quote b{font:600 12px var(--sans);color:var(--text-secondary)}
+
+/* Listes en lignes */
+.rows{list-style:none;margin:0;padding:0}
+.rows li{display:flex;justify-content:space-between;gap:12px;align-items:baseline;padding:11px 0;border-top:1px solid var(--divider);font:500 15px var(--sans);color:var(--text)}
+.rows li span{font:400 12px var(--sans);color:var(--text-secondary);text-align:right;white-space:nowrap}
+.timeline li{justify-content:flex-start}
+.timeline li b{font:600 15px var(--sans);min-width:5.5em;color:var(--text)}
+.timeline li em{font:400 15px var(--sans);color:var(--text-body);font-style:normal}
+
+/* Chiffres clés */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.stat{border-top:1px solid var(--divider);padding-top:10px}
+.stat b{display:block;font:500 32px/1 var(--serif);color:var(--text)}
+
+/* Étiquettes */
+.tags{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:4px 0 0;padding:0}
+.tags li{font:400 13px var(--sans);color:var(--text-secondary);border:1px solid var(--frame);border-radius:20px;padding:4px 12px}
+
+/* Ouverture */
+.hero{display:grid;grid-template-columns:1fr;gap:24px;align-items:center}
+.hero .photo{margin:0;display:flex;flex-direction:column;gap:8px}
+.hero img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:2px;background:var(--ph1)}
+.hero .mono{align-items:center;justify-content:center;border:1px solid var(--divider);border-radius:2px;padding:40px 20px;min-height:100%}
+.hero .mono img{width:min(220px,60%);aspect-ratio:1;object-fit:contain;background:none}
+@media(min-width:640px){.hero{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:32px}}
+
+/* Grilles */
+.cols{display:grid;grid-template-columns:1fr;gap:var(--gap)}
+@media(min-width:640px){.cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1024px){.cols.three{grid-template-columns:repeat(3,minmax(0,1fr))}}
+main{display:flex;flex-direction:column;gap:var(--gap);padding:var(--gap) 0 calc(var(--gap)*2)}
+.stack{display:flex;flex-direction:column;gap:var(--gap)}
+
+/* En-tête et navigation en pilule */
+.head{position:sticky;top:0;z-index:10;background:var(--bg);padding:14px 0}
+.head .wrap{display:flex;flex-direction:column;gap:12px}
+.logo{font:500 21px/1 var(--logo);letter-spacing:-.04em;color:var(--text);text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+.logo img{width:40px;height:40px;margin-right:10px}
+.seg{display:flex;gap:2px;background:var(--surface);border:1px solid var(--divider);border-radius:23px;padding:4px;box-shadow:0 1px 3px rgba(0,0,0,.07);overflow-x:auto;scrollbar-width:none}
+.seg::-webkit-scrollbar{display:none}
+.seg a{flex:1 0 auto;display:flex;align-items:center;justify-content:center;height:38px;padding:0 14px;border-radius:19px;color:var(--text-secondary);text-decoration:none;font:500 14px var(--sans);white-space:nowrap}
+.seg a[aria-current=page]{background:#F5F5F5;color:#0B0B0B}
+@media(min-width:1024px){.head .wrap{flex-direction:row;align-items:center;justify-content:space-between}.seg a{flex:0 0 auto}}
+
+/* Sélecteur de langue (prêt, masqué tant que EN n'existe pas) */
+.lang-nav[hidden]{display:none}
+.lang-nav{display:flex;gap:2px;background:var(--surface);border:1px solid var(--divider);border-radius:23px;padding:4px}
+.lang-nav a{display:flex;align-items:center;height:38px;padding:0 12px;border-radius:19px;color:var(--text-secondary);text-decoration:none;font:500 14px var(--sans)}
+.lang-nav a[aria-current=true]{background:#F5F5F5;color:#0B0B0B}
+
+/* Étapes numérotées (Venir en Suisse) */
+.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{counter-increment:s;border-top:1px solid var(--divider);padding:12px 0 12px 40px;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:0;top:8px;font:500 26px/1 var(--serif);color:var(--text)}
+.steps b{display:block;font:500 15px var(--sans);color:var(--text);margin-bottom:2px}
+
+/* Contact */
+.mail{font:400 clamp(24px,3.4vw,34px)/1.15 var(--serif);color:var(--text);word-break:break-all}
+
+/* Pied de page */
+footer{padding:8px 0 32px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--text-muted)}
+.foot-links{display:flex;gap:14px;flex-wrap:wrap}
+.foot-links a{color:var(--text-muted)}
