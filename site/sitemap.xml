@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://veronicarato.com/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://veronicarato.com/formation-postgraduee-psychiatrie-geneve/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://veronicarato.com/venir-en-suisse/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://veronicarato.com/venir-en-suisse/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://veronicarato.com/pt/vir-para-a-suica/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://veronicarato.com/es/venir-a-suiza/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://veronicarato.com/venir-en-suisse/"/>
+  </url>
+  <url>
+    <loc>https://veronicarato.com/pt/vir-para-a-suica/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://veronicarato.com/venir-en-suisse/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://veronicarato.com/pt/vir-para-a-suica/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://veronicarato.com/es/venir-a-suiza/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://veronicarato.com/venir-en-suisse/"/>
+  </url>
+  <url>
+    <loc>https://veronicarato.com/es/venir-a-suiza/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://veronicarato.com/venir-en-suisse/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://veronicarato.com/pt/vir-para-a-suica/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://veronicarato.com/es/venir-a-suiza/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://veronicarato.com/venir-en-suisse/"/>
+  </url>
+  <url>
+    <loc>https://veronicarato.com/expertises-psychiatriques/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://veronicarato.com/consultation/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://veronicarato.com/tdah-adulte/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://veronicarato.com/perspectives/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://veronicarato.com/perspectives/tdah-addiction-recompense-immediate/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://veronicarato.com/sommeil/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://veronicarato.com/a-propos/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://veronicarato.com/contact/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://veronicarato.com/mentions-legales/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+  </url>
+</urlset>

@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /perspectives/gabarit-article.html
+Disallow: /une-idee-une-minute/
+
+Sitemap: https://veronicarato.com/sitemap.xml
