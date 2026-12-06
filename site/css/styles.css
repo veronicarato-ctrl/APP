@@ -120,6 +120,8 @@ main{display:flex;flex-direction:column;gap:var(--gap);padding:var(--gap) 0 calc
 .lang-nav{display:flex;gap:2px;background:var(--surface);border:1px solid var(--divider);border-radius:23px;padding:4px}
 .lang-nav a{display:flex;align-items:center;height:38px;padding:0 12px;border-radius:19px;color:var(--text-secondary);text-decoration:none;font:500 14px var(--sans)}
 .lang-nav a[aria-current=true]{background:#F5F5F5;color:#0B0B0B}
+.seg button,.lang-nav button{display:flex;align-items:center;height:38px;padding:0 12px;border-radius:19px;background:transparent;border:0;color:var(--text-secondary);font:500 14px var(--sans);cursor:pointer;white-space:nowrap}
+.seg button[aria-pressed=true],.lang-nav button[aria-pressed=true]{background:#F5F5F5;color:#0B0B0B}
 
 /* Étapes numérotées (Venir en Suisse) */
 .steps{list-style:none;margin:0;padding:0;counter-reset:s}
