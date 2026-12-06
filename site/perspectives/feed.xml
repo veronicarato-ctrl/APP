@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Perspectives, le blog TDAH de la Dre Verónica Rato</title>
+<link>https://veronicarato.com/perspectives/</link>
+<description>Un article par semaine pour défaire les idées reçues sur le TDAH de l'adulte, croisé avec la toxicologie, le couple, le sommeil, le travail et la médecine d'assurance.</description>
+<language>fr</language>
+<atom:link href="https://veronicarato.com/perspectives/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>« Le TDAH est une addiction à la récompense immédiate »</title>
+<link>https://veronicarato.com/perspectives/tdah-addiction-recompense-immediate/</link>
+<guid>https://veronicarato.com/perspectives/tdah-addiction-recompense-immediate/</guid>
+<description>Défaire l'idée reçue que le TDAH serait une addiction à la récompense immédiate, le besoin de nouveauté, d'urgence ou d'intérêt parle de la mise en route, pas d'un rapport à une substance.</description>
+<category>TDAH et toxicologie</category>
+<!-- pubDate à ajouter à la publication de l'article, au format RFC 822, par exemple Tue, 06 Jan 2026 06:00:00 +0100 -->
+</item>
+</channel>
+</rss>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gabarit d'article Perspectives · ne pas indexer</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Gabarit interne pour créer un nouvel article de Perspectives, copier ce fichier dans un nouveau dossier, remplacer les champs entre crochets et retirer le noindex.">
+<link rel="icon" type="image/png" href="../img/favicon.png">
+<link rel="stylesheet" href="../css/styles.css">
+<!--
+Gabarit d'article Perspectives, marche à suivre.
+1. Copier ce fichier dans perspectives/<slug-de-l-article>/index.html
+2. Remplacer TITRE, DESCRIPTION, THEME, le contenu et les dates entre crochets
+3. Ajouter une entrée Article avec datePublished dans le JSON-LD ci-dessous
+4. Ajouter la ligne de l'article dans la liste de perspectives/index.html avec le thème data-theme qui convient
+5. Ajouter un item dans perspectives/feed.xml avec le lien et la date
+6. Retirer la balise meta robots noindex, la caisse d'instructions et ce commentaire
+Règles d'écriture, style direct, dense et fluide, pas de deux-points, de point-virgule ni de tiret dans la prose, jamais « documenté », « objectivé » ni aucune forme du verbe « relever », pas de cas cliniques ni de patients inventés.
+-->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"[TITRE DE L'ARTICLE]","description":"[DESCRIPTION COURTE]","author":{"@type":"Person","name":"Dre méd. Verónica Rato"},"image":"https://veronicarato.com/img/veronica-rato.jpg","datePublished":"[DATE DE PUBLICATION, AAAA-MM-JJ]","mainEntityOfPage":"https://veronicarato.com/perspectives/[SLUG]/","inLanguage":"fr"}
+</script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<header class="head">
+  <div class="wrap">
+    <a class="logo" href="../"><img src="../img/logo-vr-blanc.png" alt="" width="40" height="40">Dre Verónica Rato</a>
+    <nav class="seg" aria-label="Pages principales">
+      <a href="../">Accueil</a>
+      <a href="../formation-postgraduee-psychiatrie-geneve/">Formation</a>
+      <a href="../expertises-psychiatriques/">Expertises</a>
+      <a href="../consultation/">Consultation</a>
+      <a href="../tdah-adulte/">TDAH</a>
+      <a href="../sommeil/">Sommeil</a>
+      <a href="../a-propos/">À propos</a>
+      <a href="../contact/">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="contenu">
+
+  <article class="box" aria-labelledby="t-article">
+    <p class="caption"><a href="../">Perspectives</a> · [THÈME, TDAH et toxicologie, couple, sommeil, travail et burnout, médecine d'assurance]</p>
+    <h1 class="box-title" id="t-article">[TITRE DE L'ARTICLE]</h1>
+    <p class="sub read">[CHAPEAU D'UNE PHRASE]</p>
+    <div class="read" style="display:flex;flex-direction:column;gap:12px">
+      <p>[PARAGRAPHE 1]</p>
+      <p>[PARAGRAPHE 2]</p>
+      <p>[PARAGRAPHE 3]</p>
+    </div>
+    <p class="note read">Publié le [DATE DE PUBLICATION], par la Dre méd. Verónica Rato.</p>
+    <div class="actions">
+      <a class="btn-small" href="../tdah-adulte/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>TDAH de l'adulte</a>
+      <a class="btn-small" href="../"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Tous les articles</a>
+    </div>
+  </article>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="y">2026</span> Dre méd. Verónica Rato, Genève</span>
+    <nav class="foot-links" aria-label="Liens de pied de page">
+      <a href="../tdah-adulte/">TDAH de l'adulte</a>
+      <a href="../contact/">Contact</a>
+      <a href="../mentions-legales/">Mentions légales et protection des données</a>
+    </nav>
+    <span>Psychiatre et psychothérapeute FMH</span>
+  </div>
+</footer>
+
+<script src="../js/main.js" defer></script>
+</body>
+</html>
